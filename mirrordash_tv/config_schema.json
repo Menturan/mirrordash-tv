@@ -11,14 +11,14 @@
       "type": "object",
       "format": "list",
       "title": "Channel",
-      "description": "What to play: a ready-made channel, or one of your own sources.",
+      "description": "A ready-made channel, or one of your own.",
       "help": "Your own sources are in the list below (save a new source first, then choose it here). SVT only shows its channels in Sweden. Renamed or removed a source? Choose again here. It plays whenever the module is enabled and shown: its schedule and Privacy Mode stop it."
     },
     "own_sources": {
       "type": "array",
       "title": "Your own sources",
-      "description": "Streams you add yourself; they show up in the Channel list above.",
-      "help": "An HLS (.m3u8) or MP4 address, on the internet or on your home network (a NAS, a camera). Home-network addresses need MirrorDash 0.18.",
+      "description": "Streams you add yourself.",
+      "help": "They show up in the Channel list above.\n\nAn HLS (.m3u8) or MP4 address, on the internet or on your home network (a NAS, a camera). Home-network addresses need MirrorDash 0.18.",
       "items": {
         "type": "object",
         "title": "Source",
@@ -42,7 +42,8 @@
       "enum_titles": ["3.5 mm jack", "The screen (HDMI)"],
       "default": "jack",
       "title": "Speakers",
-      "description": "Where the sound goes. The screen only if it has speakers: one without them stays silent."
+      "description": "Where the sound goes.",
+      "help": "Choose the screen only if it has speakers: one without them stays silent."
     },
     "volume": {
       "type": "integer",
@@ -51,13 +52,15 @@
       "maximum": 100,
       "default": 35,
       "title": "Volume",
-      "description": "How loud, as it sounds (0-100). The Settings tab's volume sets the whole mirror's."
+      "description": "How loud, as it sounds (0-100).",
+      "help": "The Settings tab's volume sets the whole mirror's."
     },
     "fullscreen": {
       "type": "boolean",
       "default": false,
       "title": "Fullscreen",
-      "description": "Cover the whole screen with the picture. No other card can be seen meanwhile."
+      "description": "Cover the whole screen with the picture.",
+      "help": "No other card can be seen meanwhile."
     }
   }
 }
